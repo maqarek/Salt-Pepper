@@ -1,0 +1,64 @@
+# Visual Studio user-specific & cache files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+*.vcxproj.user
+
+# Build directories (.NET & C++/MASM)
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Win32/
+ARM/
+ARM64/
+
+# Build & linker artifacts
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.tlog/
+*.tlog
+*.log
+*.recipe
+*.lastbuildstate
+*.FileListAbsolute.txt
+*.idb
+*.ipch
+*.pch
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+*.aps
+*.ncb
+*.opt
+*.plg
+*.bsc
+*.sbr
+
+# NuGet & Visual Studio generated files
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Other IDEs & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini

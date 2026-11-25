@@ -1,0 +1,24 @@
+﻿
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <RootNamespace>Salt_Pepper</RootNamespace>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Salt&amp;PepperLib\Salt&amp;PepperCsharp.csproj" />
+  </ItemGroup>
+
+	<Target Name="CopyAsmDll" AfterTargets="Build">
+		<Copy SourceFiles="$(SolutionDir)x64\$(Configuration)\Asm.dll"
+			  DestinationFolder="$(TargetDir)"
+			  SkipUnchangedFiles="true" />
+	</Target>
+	
+</Project>
